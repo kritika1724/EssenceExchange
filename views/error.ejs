@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f8f9fa;
+      margin: 0;
+    }
+    h1 {
+      color: #dc3545;
+      font-size: 2em;
+    }
+    p {
+      color: #555;
+    }
+    a {
+      text-decoration: none;
+      color: white;
+      background: #007BFF;
+      padding: 10px 15px;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>⚠️ <%= message || "Something went wrong!" %></h1>
+  <p>Please check the URL or try again later.</p>
+  <a href="/listings">Go Back to Listings</a>
+</body>
+</html>

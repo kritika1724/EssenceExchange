@@ -1,0 +1,141 @@
+/* ===========================================
+   Navbar Styling - Matching EJS Page Aesthetic
+   =========================================== */
+
+/* Base navbar */
+.navbar {
+  background-color: #fafafa !important;         /* soft neutral background */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);   /* soft shadow for depth */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect to add life when scrolling */
+.navbar:hover {
+  background-color: #ffffff !important;
+}
+
+/* Brand logo/text */
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #f7c873 !important;      /* elegant teal tone */
+  letter-spacing: 0.6px;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #004c4c !important;
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  margin-right: 18px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #008080 !important;
+  transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link.active {
+  color: #008080 !important;
+  border-bottom: 2px solid #008080;
+}
+
+/* Dropdown styling */
+.dropdown-menu {
+  border-radius: 12px;
+  padding: 8px 0;
+  border: none;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.dropdown-item {
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #e6f9f7; /* soft mint hover */
+  color: #008080;
+}
+
+/* Search form styling */
+.form-control {
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  padding-left: 15px;
+  transition: box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 8px rgba(0, 128, 128, 0.3);
+  border-color: #008080;
+}
+
+/* Search button */
+.btn-outline-success {
+  color: #008080;
+  border-color: #008080;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #008080;
+  color: white;
+}
+
+/* Navbar toggler (for mobile) */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* Optional: smooth shadow on scroll */
+.scrolled {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #ffffff !important;
+  transition: 0.3s;
+}
+/* Center navbar links */
+.navbar-nav {
+  position: absolute;       /* allow manual centering */
+  left: 50%;                /* start at center */
+  transform: translateX(-50%); /* move left by 50% of width */
+}
+
+.navbar-nav .nav-item {
+  margin: 0 10px;           /* spacing between links */
+}
+
+/* Keep search form on the right */
+.form-inline, .d-flex {
+  margin-left: auto;
+}
+
+/* Keep brand on the left */
+.navbar-brand {
+  z-index: 2;
+}
+.fa-k{
+    color: #008080;
+}
+.fa-a{
+    color: #008080;
+}
